@@ -1,96 +1,154 @@
-<!doctype html>
-<html lang="zh-Hant">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Handy168 提供家居維修、安裝及日常保養服務，讓家居保持舒適、安全、好用。">
-  <meta name="theme-color" content="#101827">
-  <title>Handy168｜家居維修・安裝・保養</title>
-  <link rel="icon" href="logo-handy168.jpeg">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Handy168 provides home repairs, painting, plumbing, electrical, air conditioning, furniture assembly, cleaning and renovation services across Greater Manchester.">
+<meta name="theme-color" content="#101827">
+<title>Handy168 | Home Repairs & Renovation Greater Manchester</title>
+<style>
+:root{--navy:#101827;--orange:#ff9700;--white:#fff;--grey:#aab4c4}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;color:#172033}
+header{background:var(--navy);color:white;padding:14px 7%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:10}
+.brand{display:flex;align-items:center;gap:12px;font-size:24px;font-weight:bold}
+.brand img{width:48px;height:48px;border-radius:50%;object-fit:cover}
+.brand span span{color:var(--orange)}
+nav{display:flex;align-items:center;gap:22px}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:var(--orange)}
+button,.btn{cursor:pointer;border:0;padding:12px 20px;font-weight:bold;text-decoration:none;display:inline-block}
+.lang{background:var(--orange);color:var(--navy);border-radius:4px}
+.hero{background:linear-gradient(90deg,#101827f5,#1018279c),url('handy168-banner.jpeg') center/cover;min-height:560px;display:flex;align-items:center;padding:70px 10%;color:white}
+.hero-content{max-width:650px}
+.eyebrow{color:var(--orange);letter-spacing:3px;font-size:12px;font-weight:bold}
+h1{font-size:clamp(40px,6vw,68px);line-height:1.12;margin:15px 0}
+.hero p{font-size:18px;color:#d5dbe5;line-height:1.7}
+.primary{background:var(--orange);color:var(--navy);border-radius:4px;margin:10px 8px 0 0}
+.secondary{border:1px solid white;color:white;border-radius:4px;margin-top:10px}
+section{padding:80px 9%}
+.heading{text-align:center;max-width:680px;margin:0 auto 42px}
+.heading h2{font-size:36px;margin:8px}
+.heading p{color:#687386;line-height:1.7}
+.services{background:#f6f7f9}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:white;padding:26px;border:1px solid #e6e9ef;border-radius:5px}
+.card .symbol{font-size:30px;color:var(--orange)}
+.card h3{font-size:19px;margin:12px 0 8px}
+.card p{font-size:14px;color:#687386;line-height:1.7}
+.about{background:var(--navy);color:white;text-align:center}
+.about p{max-width:750px;margin:15px auto;color:#c7d0dd;line-height:1.8}
+.areas{background:#f6f7f9;text-align:center}
+.area-list{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.area-list span{background:white;border:1px solid #e1e5eb;padding:10px 17px;border-radius:30px;font-size:14px}
+.contact{background:#fff0d9;text-align:center}
+.contact h2{font-size:36px}
+.contact p{line-height:1.8}
+footer{background:var(--navy);color:#c4ccda;text-align:center;padding:28px 15px;font-size:13px}
+.whatsapp{position:fixed;right:20px;bottom:20px;background:#20bd63;color:white;border-radius:50px;padding:15px 21px;text-decoration:none;font-weight:bold;box-shadow:0 4px 20px #0003;z-index:20}
+[hidden]{display:none!important}
+@media(max-width:760px){
+ header{padding:10px 5%;flex-wrap:wrap}
+ nav{width:100%;justify-content:center;flex-wrap:wrap;gap:13px;margin-top:12px}
+ nav a{font-size:12px}
+ .hero{min-height:540px;padding:65px 7%}
+ section{padding:60px 6%}
+ .grid{grid-template-columns:1fr}
+ .heading h2,.contact h2{font-size:29px}
+ .whatsapp{right:12px;bottom:12px}
+}
+</style>
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="Handy168 首頁">
-      <img src="logo-handy168.jpeg" alt="Handy168 標誌">
-      <span>Handy<strong>168</strong></span>
-    </a>
-    <button class="menu-toggle" aria-label="開啟導覽選單" aria-expanded="false">☰</button>
-    <nav class="nav" aria-label="主導覽">
-      <a href="#services">服務項目</a><a href="#about">關於我們</a><a href="#process">服務流程</a><a href="#contact" class="nav-cta">聯絡我們</a>
-    </nav>
-  </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="hero-shade"></div>
-      <div class="hero-content">
-        <p class="eyebrow">YOUR HOME, OUR HANDS</p>
-        <h1>家居大小事，<br><span>交給 Handy168。</span></h1>
-        <p class="hero-copy">由日常小修到家居安裝，以細心、可靠的服務，幫你打理每個生活細節。</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#contact">預約查詢 <span>→</span></a>
-          <a class="button button-ghost" href="#services">了解服務</a>
-        </div>
-        <div class="hero-note"><span class="dot"></span> 家居維修・安裝・日常保養</div>
-      </div>
-      <div class="hero-mark">H168 <span>HANDY SERVICE</span></div>
-    </section>
+<header>
+ <div class="brand">
+  <img src="logo-handy168.jpeg" alt="Handy168 Logo">
+  <span>Handy<span>168</span></span>
+ </div>
+ <nav>
+  <a href="#services" data-en="Services" data-zh="服務項目">Services</a>
+  <a href="#about" data-en="About Us" data-zh="關於我們">About Us</a>
+  <a href="#areas" data-en="Areas" data-zh="服務地區">Areas</a>
+  <a href="#contact" data-en="Contact" data-zh="聯絡我們">Contact</a>
+  <button class="lang" onclick="switchLang()" id="langButton">繁體中文</button>
+ </nav>
+</header>
 
-    <section class="trust-strip" aria-label="服務理念">
-      <div><b>01</b><span>細心聆聽<br><small>了解實際需要</small></span></div>
-      <div><b>02</b><span>清晰溝通<br><small>先了解再安排</small></span></div>
-      <div><b>03</b><span>用心處理<br><small>重視每個細節</small></span></div>
-    </section>
+<main>
+<section class="hero">
+ <div class="hero-content">
+  <div class="eyebrow">HANDY168 • GREATER MANCHESTER</div>
+  <h1 data-en="Your Home, Our Hands." data-zh="家居大小事，交給 Handy168。">Your Home, Our Hands.</h1>
+  <p data-en="Professional Home Repairs, Painting, Plumbing, Electrical, Air Conditioning, Furniture Assembly, Cleaning & Renovation Services." data-zh="專業家居維修、油漆、水電、冷氣安裝、家具組裝、清潔及裝修工程服務。">Professional Home Repairs, Painting, Plumbing, Electrical, Air Conditioning, Furniture Assembly, Cleaning & Renovation Services.</p>
+  <a class="btn primary" href="https://wa.me/447833863224" data-en="Get a Free Enquiry →" data-zh="WhatsApp 即時查詢 →">Get a Free Enquiry →</a>
+  <a class="btn secondary" href="#services" data-en="Our Services" data-zh="了解服務">Our Services</a>
+ </div>
+</section>
 
-    <section class="section services" id="services">
-      <div class="section-heading">
-        <p class="eyebrow">WHAT WE DO</p>
-        <h2>一站式家居支援</h2>
-        <p>無論是日常維修，還是新添置家具的安裝，都可以先與我們聯絡，按你的需要安排。</p>
-      </div>
-      <div class="service-grid">
-        <article class="service-card"><div class="service-icon">⌂</div><span class="service-no">01 / REPAIR</span><h3>家居小型維修</h3><p>處理日常家居損耗及小型修繕，讓生活空間保持整潔好用。</p></article>
-        <article class="service-card"><div class="service-icon">⚒</div><span class="service-no">02 / INSTALL</span><h3>家具及用品安裝</h3><p>協助組裝家具、安裝家居用品，按現場情況提供安排。</p></article>
-        <article class="service-card"><div class="service-icon">▦</div><span class="service-no">03 / MAINTAIN</span><h3>家居保養及檢查</h3><p>針對日常使用需要作基本檢查及保養，及早留意小問題。</p></article>
-        <article class="service-card"><div class="service-icon">✦</div><span class="service-no">04 / CUSTOM</span><h3>其他家居雜項</h3><p>有其他家居工作需要？歡迎提供照片及簡單描述，讓我們先作評估。</p></article>
-      </div>
-      <p class="fine-print">* 以上為網站初稿服務分類，實際服務範圍、報價及可安排項目請以 Handy168 確認為準。</p>
-    </section>
+<section class="services" id="services">
+ <div class="heading">
+  <div class="eyebrow">WHAT WE DO</div>
+  <h2 data-en="Our Professional Services" data-zh="我們的專業服務">Our Professional Services</h2>
+  <p data-en="From small household repairs to complete home improvements, Handy168 is here to help." data-zh="由日常家居維修到室內翻新，Handy168 為你提供家居支援。">From small household repairs to complete home improvements, Handy168 is here to help.</p>
+ </div>
+ <div class="grid" id="serviceGrid">
+  <article class="card"><div class="symbol">⌂</div><h3 data-en="Home Repairs" data-zh="家居維修">Home Repairs</h3><p data-en="General household repairs and maintenance." data-zh="日常家居維修及保養。">General household repairs and maintenance.</p></article>
+  <article class="card"><div class="symbol">▤</div><h3 data-en="Painting & Decorating" data-zh="油漆及裝飾工程">Painting & Decorating</h3><p data-en="Interior painting, wall refresh and decorating." data-zh="室內油漆、牆身翻新及裝飾。">Interior painting, wall refresh and decorating.</p></article>
+  <article class="card"><div class="symbol">⚡</div><h3 data-en="Plumbing & Electrical" data-zh="水電工程">Plumbing & Electrical</h3><p data-en="Household plumbing and electrical work, subject to applicable qualifications and requirements." data-zh="家居水喉及電力工程，按適用資格及法規安排。">Household plumbing and electrical work, subject to applicable qualifications and requirements.</p></article>
+  <article class="card"><div class="symbol">❄</div><h3 data-en="Air Conditioning" data-zh="冷氣安裝">Air Conditioning</h3><p data-en="Air conditioning installation and related services." data-zh="冷氣設備安裝及相關服務。">Air conditioning installation and related services.</p></article>
+  <article class="card"><div class="symbol">▦</div><h3 data-en="Furniture Assembly" data-zh="家具組裝">Furniture Assembly</h3><p data-en="Furniture assembly for beds, wardrobes, desks and more." data-zh="床架、衣櫃、書桌及各類家具組裝。">Furniture assembly for beds, wardrobes, desks and more.</p></article>
+  <article class="card"><div class="symbol">✧</div><h3 data-en="Cleaning Services" data-zh="家居清潔">Cleaning Services</h3><p data-en="Domestic cleaning and household tidying." data-zh="家居清潔及整理服務。">Domestic cleaning and household tidying.</p></article>
+  <article class="card"><div class="symbol">⌂</div><h3 data-en="Renovation" data-zh="裝修工程">Renovation</h3><p data-en="Home improvement, refurbishment and renovation projects." data-zh="家居改善、室內翻新及裝修工程。">Home improvement, refurbishment and renovation projects.</p></article>
+ </div>
+</section>
 
-    <section class="about-section" id="about">
-      <div class="about-image"><img src="handy168-banner.jpeg" alt="Handy168 品牌形象橫幅"></div>
-      <div class="about-copy">
-        <p class="eyebrow">ABOUT HANDY168</p>
-        <h2>讓維修安排，<br><span>變得簡單一點。</span></h2>
-        <p>家居需要打理的事情不少。Handy168 希望成為你可靠的家居支援夥伴，以清晰溝通、合適安排和認真態度，協助處理生活中的大小家居事項。</p>
-        <a class="text-link" href="#contact">告訴我們你的需要 <span>↗</span></a>
-      </div>
-    </section>
+<section class="about" id="about">
+ <div class="eyebrow">ABOUT HANDY168</div>
+ <h2 data-en="Your Trusted Home Service Partner" data-zh="值得信賴的家居服務夥伴">Your Trusted Home Service Partner</h2>
+ <p data-en="At Handy168, we help make home maintenance simpler. We listen to your needs, communicate clearly and arrange services with care and attention to detail." data-zh="Handy168 致力令家居維修及保養變得更簡單。我們重視客戶需要、清晰溝通及每個服務細節。">At Handy168, we help make home maintenance simpler. We listen to your needs, communicate clearly and arrange services with care and attention to detail.</p>
+</section>
 
-    <section class="section process" id="process">
-      <div class="section-heading">
-        <p class="eyebrow">HOW IT WORKS</p><h2>簡單三步，安排服務</h2>
-      </div>
-      <div class="steps">
-        <div class="step"><span>01</span><h3>聯絡查詢</h3><p>說明需要處理的項目，並可附上照片。</p></div>
-        <div class="step"><span>02</span><h3>了解及報價</h3><p>確認工作內容、地點及安排，再溝通報價。</p></div>
-        <div class="step"><span>03</span><h3>確認服務</h3><p>雙方確認時間及細節後，安排上門處理。</p></div>
-      </div>
-    </section>
+<section class="areas" id="areas">
+ <div class="eyebrow">OUR SERVICE AREAS</div>
+ <h2 data-en="Serving Greater Manchester" data-zh="服務 Greater Manchester 大曼徹斯特地區">Serving Greater Manchester</h2>
+ <p data-en="Contact us to check availability in your area." data-zh="歡迎聯絡我們，查詢你所在區域的服務安排。">Contact us to check availability in your area.</p>
+ <div class="area-list">
+  <span>Manchester</span><span>Salford</span><span>Bolton</span><span>Bury</span><span>Oldham</span><span>Rochdale</span><span>Stockport</span><span>Tameside</span><span>Trafford</span><span>Wigan</span>
+ </div>
+</section>
 
-    <section class="contact-section" id="contact">
-      <div><p class="eyebrow">GET IN TOUCH</p><h2>有家居事項需要幫手？</h2><p>簡單講講你的需要，我們會與你跟進。</p></div>
-      <div class="contact-actions">
-        <!-- 請將下方 # 改成你的 WhatsApp 連結，例如 https://wa.me/85212345678 -->
-        <a class="button button-primary" href="mailto:YOUR-EMAIL@example.com?subject=Handy168%20服務查詢">電郵查詢 <span>↗</span></a>
-        <a class="button button-outline" href="#top">返回頁頂 ↑</a>
-        <small>電郵：YOUR-EMAIL@example.com<br>電話／WhatsApp：請填上你的聯絡號碼</small>
-      </div>
-    </section>
-  </main>
+<section class="contact" id="contact">
+ <div class="eyebrow">GET IN TOUCH</div>
+ <h2 data-en="Let's Make Your Home Better" data-zh="讓我們幫你改善家居">Let's Make Your Home Better</h2>
+ <p data-en="Tell us what you need. Contact Handy168 today for an enquiry." data-zh="告訴我們你的需要，立即聯絡 Handy168 查詢。">Tell us what you need. Contact Handy168 today for an enquiry.</p>
+ <p><strong>Handy168</strong></p>
+ <p>Tel / WhatsApp: <a href="tel:+447833863224">07833 863224</a></p>
+ <p>Email: <a href="mailto:ukhandy168@gmail.com">ukhandy168@gmail.com</a></p>
+ <a class="btn primary" href="https://wa.me/447833863224" data-en="Message Us on WhatsApp" data-zh="透過 WhatsApp 聯絡我們">Message Us on WhatsApp</a>
+</section>
+</main>
 
-  <footer class="footer"><a class="footer-brand" href="#top">Handy<strong>168</strong></a><span>© <span id="year"></span> Handy168. All rights reserved.</span><a href="#top">Back to top ↑</a></footer>
-  <script src="script.js"></script>
+<footer>
+ <strong>Handy168</strong><br>
+ Serving Greater Manchester, United Kingdom<br>
+ © <span id="year"></span> Handy168. All Rights Reserved.
+</footer>
+
+<a class="whatsapp" href="https://wa.me/447833863224" aria-label="WhatsApp Handy168">WhatsApp</a>
+
+<script>
+let language='en';
+function switchLang(){
+ language=language==='en'?'zh':'en';
+ document.documentElement.lang=language==='en'?'en':'zh-Hant';
+ document.querySelectorAll('[data-en]').forEach(el=>{
+   el.textContent=el.dataset[language];
+ });
+ document.getElementById('langButton').textContent=language==='en'?'繁體中文':'English';
+}
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
 </body>
 </html>

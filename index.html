@@ -608,11 +608,17 @@ footer{
 </a>
 
 <script>
-if ("scrollRestoration" in history) {
+  if ("scrollRestoration" in history) {
   history.scrollRestoration = "manual";
 }
 
-function returnToTop() {
+window.addEventListener("load", function () {
+  if (!window.location.hash) {
+    window.scrollTo(0, 0);
+  }
+});
+
+  function returnToTop() {
   if (!window.location.hash) {
     window.scrollTo(0, 0);
   }

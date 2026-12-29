@@ -608,7 +608,27 @@ footer{
 </a>
 
 <script>
-let language = 'zh';
+if ("scrollRestoration" in history) {
+  history.scrollRestoration = "manual";
+}
+
+function returnToTop() {
+  if (!window.location.hash) {
+    window.scrollTo(0, 0);
+  }
+}
+
+window.addEventListener("pageshow", function () {
+  returnToTop();
+
+  requestAnimationFrame(function () {
+    requestAnimationFrame(returnToTop);
+  });
+
+  setTimeout(returnToTop, 120);
+});
+  
+  let language = 'zh';
 
 function switchLang(){
   language = language === 'zh' ? 'en' : 'zh';
